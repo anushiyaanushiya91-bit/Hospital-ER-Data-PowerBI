@@ -13,12 +13,22 @@ This project focuses on analyzing Hospital Emergency Room (ER) data using Micros
 - Support better healthcare decision-making.
 
 ## 3. Dataset
-**Dataset:** Hospital Emergency Room Dataset (2023–2024)
+**Dataset Name:** Hospital Emergency Room Dataset (2023–2024)
 
-**Domain:** Healthcare / Health Management
+**Dataset Description:**
+The dataset contains 519 patient records and 12 attributes related to hospital emergency room visits.
 
-The dataset contains patient-related information, including patient ID, gender, patient satisfaction, and waiting time.
+The dataset includes:
+- Patient Admission Date
+- Gender
+- Age
+- Race
+- Department Referral
+- Admission Status
+- Patient Satisfaction Score
+- Patient Waiting Time
 
+**Data Source:** Hospital Emergency Room Dataset used for this project.
 ## 4. Tools & Technologies
 - Microsoft Excel – Data cleaning, handling missing values, formatting, and preliminary analysis.
 - Power Query – Data transformation, duplicate removal, and data type correction.
